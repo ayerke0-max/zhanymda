@@ -1,0 +1,6 @@
+{
+  "name": "Жанымда",
+  "description": "24/7 психологиялық қолдау платформасы — Сіз жалғыз емессіз. Біз сізді тыңдауға дайынбыз.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
